@@ -41,6 +41,18 @@ It was built by a working contractor, for contractors.
   <img src="pictures/steps.png" alt="1. Drop the drawings in. 2. Check the takeoff. 3. Price it. 4. Quote, then run it." width="100%">
 </picture>
 
+## We gave the same job to an AI
+
+<p align="center">
+  <img src="pictures/ai-comparison.gif" alt="The same job priced twice, without VAT. An AI on its own: over £2 million. OneTakeoff: under £1.5 million." width="100%">
+</p>
+
+As an experiment, we gave an AI the whole brief and all the drawings for a real tender and asked it to price the job. It came to **over £2 million**. The same job in OneTakeoff came to **under £1.5 million**, about half a million pounds lower.
+
+About half of the AI's price for the work was allowances, and it then added 25% on top. OneTakeoff measured the drawings and used the firm's own rates.
+
+<sub>One job, both prices without VAT. Neither has been compared with a signed contract.</sub>
+
 ## Every trade on the same drawing
 
 <table>
@@ -199,4 +211,4 @@ No. This page is about OneTakeoff. The program's code is private and is not publ
   <a href="https://onetakeoff.co.uk">onetakeoff.co.uk</a> · <a href="https://onetakeoff.co.uk/#contact">Ask a question or book a call</a>
 </p>
 
-<p align="center"><sub>The company, clients, people, drawings, jobs and prices in these pictures are made up.<br>© 2026 GNM Design &amp; Build Ltd. All rights reserved.</sub></p>
+<p align="center"><sub>The price comparison is from one real tender. The company, clients, people, drawings, jobs and prices in all the other pictures are made up.<br>© 2026 GNM Design &amp; Build Ltd. All rights reserved.</sub></p>
